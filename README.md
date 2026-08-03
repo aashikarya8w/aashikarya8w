@@ -94,6 +94,14 @@ I'm a passionate Full Stack Developer and DSA enthusiast currently pursuing B.Te
 
 ---
 
+## 📅 CONTRIBUTION CALENDAR
+
+<div align="center">
+  <img src="https://ghchart.rshah.org/a855f7/aashikarya8w" alt="Contribution Calendar" width="95%" />
+</div>
+
+---
+
 ## 🏆 GITHUB TROPHIES
 
 <div align="center">
