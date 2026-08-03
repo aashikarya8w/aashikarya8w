@@ -1,8 +1,5 @@
 <div align="center">
 
-```
-</> 
-```
 
 # Hi there! 👋 I'm
 # <span style="color:#a855f7">AASHIK KUMAR</span>
